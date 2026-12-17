@@ -28,11 +28,11 @@ jobs:
           - '7.4.33'
           - '8.0.30'
           - '8.1.34'
-          - '8.2.36'
-          - '8.3.37'
-          - '8.4.28'
-          - '8.5.13'
-          - '8.6.0'
+          - '8.2.37'
+          - '8.3.38'
+          - '8.4.29'
+          - '8.5.14'
+          - '8.6.1'
         exclude:
           # # PHP 5.2
           # - { distro: 'rockylinux:8',  php: '5.2.17'}
@@ -105,20 +105,20 @@ jobs:
           - { distro: 'rockylinux:8',  php: '8.1.34'}
           - { distro: 'rockylinux:9',  php: '8.1.34'}
           # PHP 8.2
-          - { distro: 'rockylinux:8',  php: '8.2.36'}
-          - { distro: 'rockylinux:9',  php: '8.2.36'}
+          - { distro: 'rockylinux:8',  php: '8.2.37'}
+          - { distro: 'rockylinux:9',  php: '8.2.37'}
           # PHP 8.3
-          - { distro: 'rockylinux:8',  php: '8.3.37'}
-          - { distro: 'rockylinux:9',  php: '8.3.37'}
+          - { distro: 'rockylinux:8',  php: '8.3.38'}
+          - { distro: 'rockylinux:9',  php: '8.3.38'}
           # PHP 8.4
-          - { distro: 'rockylinux:8',  php: '8.4.28'}
+          - { distro: 'rockylinux:8',  php: '8.4.29'}
           # PHP 8.5
-          - { distro: 'rockylinux:8',  php: '8.5.13'}
+          - { distro: 'rockylinux:8',  php: '8.5.14'}
           # PHP 8.6
-          - { distro: 'ubuntu:20.04',  php: '8.6.0'}
-          - { distro: 'ubuntu:22.04',  php: '8.6.0'}
-          - { distro: 'ubuntu:24.04',  php: '8.6.0'}
-          - { distro: 'rockylinux:8',  php: '8.6.0'}
+          - { distro: 'ubuntu:20.04',  php: '8.6.1'}
+          - { distro: 'ubuntu:22.04',  php: '8.6.1'}
+          - { distro: 'ubuntu:24.04',  php: '8.6.1'}
+          - { distro: 'rockylinux:8',  php: '8.6.1'}
 
     name: "test (php-${{ matrix.php }}, ${{ matrix.distro }})"
     container: "${{ matrix.distro }}"
